@@ -18,7 +18,7 @@
 
 ## Normas
 
-- Solo librería estándar de Python 3.9+. Si una dependencia parece imprescindible, discútela antes en un issue.
+- Solo librería estándar de Python 3.10+. Si una dependencia parece imprescindible, discútela antes en un issue.
 - Los módulos de cálculo devuelven datos; la impresión va en `cli.py` y los informes en `report.py`.
 - Cualquier criterio de decisión debe ser configurable y estar documentado. Nada de "números mágicos" escondidos.
 - No añadas benchmarks del sector sin una fuente pública citada en la documentación.

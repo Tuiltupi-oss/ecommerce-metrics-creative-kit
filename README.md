@@ -21,7 +21,7 @@ Este kit convierte esas decisiones en un proceso **repetible y transparente**: f
 
 ## Requisitos
 
-- Python 3.9 o superior. Nada más: solo librería estándar.
+- Python 3.10 o superior. Nada más: solo librería estándar.
 
 ## Instalación
 
@@ -169,7 +169,7 @@ ecommerce-metrics-creative-kit/
 │   ├── rubrica-creativos.md# criterios 1-5 y plantilla JSON
 │   └── flujo-semanal.md    # rutina de revisión reproducible
 ├── tests/                  # 21 tests (unittest, sin dependencias)
-├── .github/                # CI (Python 3.9–3.13) y plantillas de issues
+├── .github/                # CI (Python 3.10–3.13) y plantillas de issues
 ├── pyproject.toml · CHANGELOG.md · CONTRIBUTING.md · LICENSE · .gitignore
 ```
 

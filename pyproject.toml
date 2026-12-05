@@ -7,7 +7,7 @@ name = "ecommerce-metrics-creative-kit"
 version = "0.1.0"
 description = "Rentabilidad real (unit economics, ROAS de equilibrio, LTV/CAC) y auditoría estructurada de creativos para tiendas online. Sin dependencias."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Juan Gabriel Maleno Ruiz" }]
 keywords = ["ecommerce", "roas", "unit-economics", "ltv", "creative-testing", "meta-ads", "shopify"]
