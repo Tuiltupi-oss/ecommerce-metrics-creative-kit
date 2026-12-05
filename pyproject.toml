@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecommerce-metrics-creative-kit"
+version = "0.1.0"
+description = "Rentabilidad real (unit economics, ROAS de equilibrio, LTV/CAC) y auditoría estructurada de creativos para tiendas online. Sin dependencias."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Juan Gabriel Maleno Ruiz" }]
+keywords = ["ecommerce", "roas", "unit-economics", "ltv", "creative-testing", "meta-ads", "shopify"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Natural Language :: Spanish",
+]
+dependencies = []
+
+[project.scripts]
+ecomkit = "ecomkit.cli:main"
+
+[tool.setuptools]
+packages = ["ecomkit"]

@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.ipynb_checkpoints/
+
+# Editores / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secretos
+.env
+*.env
+*.key
+credentials*.json
+
+# Datos reales de tu tienda o cuentas publicitarias: NUNCA se suben.
+# Los datos ficticios de ejemplo están en examples/ (que sí se versiona).
+data/
+private/
+exports/
+*_real.csv
+*_real.json
+orders_export*.csv
+products_export*.csv
+
+# Informes generados por los comandos
+informe_*.md
+informes/
+*.out.csv
+*.out.json
