@@ -1,0 +1,17 @@
+{
+  "_nota": "Copia este archivo y ajústalo a tu cuenta. Las claves que empiezan por '_' se ignoran.",
+  "break_even_roas": 3.34,
+  "target_cpa": 13.0,
+  "weights": {"hook_rate": 15, "hold_rate": 10, "ctr": 20, "cvr": 20, "roas": 35},
+  "performance_weight": 0.7,
+  "min_impressions": 1000,
+  "min_clicks": 100,
+  "min_purchases": 3,
+  "kill_spend_multiplier": 2.0,
+  "scale_ratio": 1.2,
+  "pause_ratio": 0.8,
+  "fatigue_frequency": 3.5,
+  "fatigue_ctr_drop_pct": 25.0,
+  "weak_stage_score": 40.0,
+  "weak_rubric_value": 2
+}

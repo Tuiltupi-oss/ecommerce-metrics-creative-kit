@@ -1,0 +1,6 @@
+sku;name;price;cogs;shipping_cost;packaging_cost;return_rate;units;actual_cpa
+BATA-01;Bata polar con capucha;39,95;11,20;4,50;0,60;6;120;9,40
+LAMP-02;Lámpara proyector estrellas;34,90;14,80;5,20;0,90;8;45;12,00
+TAZA-03;Taza cerámica personalizada;19,90;5,40;3,90;0,80;3;80;6,10
+LLAV-04;Llavero grabado con foto;14,95;2,10;2,50;0,30;2;200;3,20
+CALC-05;Calcetines térmicos (pack 3);12,99;6,90;3,20;0,20;10;60;

@@ -1,0 +1,26 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Tests
+        run: python -m unittest discover -s tests -v
+      - name: Smoke test de la CLI con los ejemplos
+        run: |
+          python -m ecomkit unit-economics examples/products.csv
+          python -m ecomkit campaigns examples/campaigns.csv --margin-pct 29.9
+          python -m ecomkit ltv examples/orders.csv --margin-pct 29.9 --ad-spend 300
+          python -m ecomkit creatives examples/creatives.json --config examples/scoring_config.json

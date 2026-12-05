@@ -1,0 +1,171 @@
+{
+  "_nota": "Datos FICTICIOS de ejemplo. Métricas copiadas a mano o exportadas del gestor de anuncios; rúbrica 1-5 según docs/rubrica-creativos.md.",
+  "creatives": [
+    {
+      "id": "CR-01",
+      "name": "UGC bata - 'me la pongo al llegar a casa'",
+      "format": "video",
+      "angle": "Comodidad / rutina de invierno",
+      "days_running": 12,
+      "metrics": {
+        "spend": 640,
+        "impressions": 71000,
+        "clicks": 1490,
+        "purchases": 72,
+        "revenue": 2876.4,
+        "video_3s_views": 24850,
+        "thruplays": 7450,
+        "frequency": 1.9,
+        "ctr_first_period": 2.15,
+        "ctr_last_period": 2.05
+      },
+      "rubric": {
+        "hook": 5,
+        "value_prop": 4,
+        "social_proof": 4,
+        "cta": 3,
+        "format_fit": 5
+      }
+    },
+    {
+      "id": "CR-02",
+      "name": "Bata - antes/después sofá",
+      "format": "video",
+      "angle": "Ahorro en calefacción",
+      "days_running": 26,
+      "metrics": {
+        "spend": 600,
+        "impressions": 77000,
+        "clicks": 1320,
+        "purchases": 54,
+        "revenue": 2157.3,
+        "video_3s_views": 23100,
+        "thruplays": 5780,
+        "frequency": 4.1,
+        "ctr_first_period": 2.1,
+        "ctr_last_period": 1.35
+      },
+      "rubric": {
+        "hook": 4,
+        "value_prop": 5,
+        "social_proof": 3,
+        "cta": 4,
+        "format_fit": 4
+      }
+    },
+    {
+      "id": "CR-03",
+      "name": "Lámpara - habitación a oscuras",
+      "format": "video",
+      "angle": "Ambiente / regalo",
+      "days_running": 9,
+      "metrics": {
+        "spend": 520,
+        "impressions": 74000,
+        "clicks": 1180,
+        "purchases": 45,
+        "revenue": 1570.5,
+        "video_3s_views": 27400,
+        "thruplays": 6300,
+        "frequency": 1.6
+      },
+      "rubric": {
+        "hook": 5,
+        "value_prop": 3,
+        "social_proof": 1,
+        "cta": 2,
+        "format_fit": 4
+      }
+    },
+    {
+      "id": "CR-04",
+      "name": "Lámpara - foto de producto con precio",
+      "format": "static",
+      "angle": "Oferta directa",
+      "days_running": 9,
+      "metrics": {
+        "spend": 340,
+        "impressions": 47000,
+        "clicks": 510,
+        "purchases": 23,
+        "revenue": 802.7,
+        "frequency": 1.8
+      },
+      "rubric": {
+        "hook": 2,
+        "value_prop": 4,
+        "social_proof": 2,
+        "cta": 4,
+        "format_fit": 3
+      }
+    },
+    {
+      "id": "CR-05",
+      "name": "Llavero - carrusel de mascotas",
+      "format": "carousel",
+      "angle": "Recuerdo emocional",
+      "days_running": 6,
+      "metrics": {
+        "spend": 210,
+        "impressions": 39000,
+        "clicks": 640,
+        "purchases": 21,
+        "revenue": 313.95,
+        "frequency": 1.4
+      },
+      "rubric": {
+        "hook": 3,
+        "value_prop": 3,
+        "social_proof": 2,
+        "cta": 3,
+        "format_fit": 3
+      }
+    },
+    {
+      "id": "CR-06",
+      "name": "Taza - unboxing personalizado",
+      "format": "video",
+      "angle": "Regalo personalizado",
+      "days_running": 3,
+      "metrics": {
+        "spend": 48,
+        "impressions": 6100,
+        "clicks": 98,
+        "purchases": 1,
+        "revenue": 19.9,
+        "video_3s_views": 2190,
+        "thruplays": 520,
+        "frequency": 1.1
+      },
+      "rubric": {
+        "hook": 4,
+        "value_prop": 4,
+        "social_proof": 2,
+        "cta": 3,
+        "format_fit": 4
+      }
+    },
+    {
+      "id": "CR-07",
+      "name": "Calcetines - texto sobre fondo plano",
+      "format": "static",
+      "angle": "Precio",
+      "days_running": 7,
+      "metrics": {
+        "spend": 95,
+        "impressions": 24000,
+        "clicks": 160,
+        "purchases": 0,
+        "revenue": 0,
+        "frequency": 2.2
+      },
+      "rubric": {
+        "hook": 1,
+        "value_prop": 2,
+        "social_proof": 1,
+        "cta": 3,
+        "format_fit": 2
+      }
+    }
+  ]
+}
